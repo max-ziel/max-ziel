@@ -55,7 +55,7 @@
 <td width="58%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=max-ziel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208849215%3Fv%3D4&repos=max-ziel%2FStorageKeeper%2Cmax-ziel%2Fmax-ziel&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=max-ziel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208849215%3Fv%3D4&repos=max-ziel%2FStorageKeeper%2Cmax-ziel%2Fmax-ziel&v=recruiter-projects-1&mode=dark" width="100%" alt="Max Ziel selected projects" />
+  <img src="https://www.gitskins.com/api/section/projects?username=max-ziel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208849215%3Fv%3D4&repos=max-ziel%2FStorageKeeper%2Cmax-ziel%2&v=recruiter-projects-1&mode=dark" width="100%" alt="Max Ziel selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
@@ -64,12 +64,6 @@
 <p><sub>Java · ⭐ 0 · 🍴 0</sub></p>
 <p><a href="https://github.com/max-ziel/StorageKeeper">Read the repository →</a></p>
 </td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/max-ziel/max-ziel">max-ziel</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
